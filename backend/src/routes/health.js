@@ -1,6 +1,7 @@
 import { Router } from 'express';
-import { config } from '../config/env.js';
 import { providerStatus } from '../services/airQualityService.js';
+import { config } from '../config/env.js';
+
 
 const router = Router();
 
