@@ -3,15 +3,16 @@
    ===================================================================== */
 
 :root {
+    
+    --text-bright: #f8fafc;
+    --text-muted: #94a3b8;
+    --text-dim: #64748b;
+    --text-soft: #cbd5e1;
     --bg: #0f172a;
     --surface: #1e293b;
     --border: #334155;
     --border-strong: #475569;
     --text: #e2e8f0;
-    --text-bright: #f8fafc;
-    --text-muted: #94a3b8;
-    --text-dim: #64748b;
-    --text-soft: #cbd5e1;
     --sky: #38bdf8;
     --green: #10b981;
     --green-soft: #34d399;
