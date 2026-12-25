@@ -14,3 +14,4 @@ export function errorHandler(err, req, res, next) {
     ...(err.details ? { details: err.details } : {}),
   });
 }
+  
