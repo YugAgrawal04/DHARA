@@ -9,7 +9,7 @@ export function rateLimit({ limit, windowMs = 60_000 }) {
 
   return (req, res, next) => {
     const now = Date.now();
-    const key = req.ip;
+    const key = req.ip;   
     const entry = hits.get(key);
 
     if (!entry || now > entry.resetAt) {
