@@ -12,7 +12,7 @@ export function createApp() {
 
   app.disable('x-powered-by');                   
   app.set('trust proxy', 1);  
-  app.use(
+  app.use(    
     cors({
       origin: config.corsOrigin === '*' ? true : config.corsOrigin.split(',').map((o) => o.trim()),
     }),
